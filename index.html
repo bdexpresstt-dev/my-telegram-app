@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Short Video App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="social-links">
+        <button onclick="openSocial('https://facebook.com')">Facebook</button>
+        <button onclick="openSocial('https://youtube.com')">YouTube</button>
+        <button onclick="openSocial('https://tiktok.com')">TikTok</button>
+    </div>
+
+    <div class="container">
+        <h2>আজকের শর্ট ভিডিওসমূহ</h2>
+        
+        <div class="video-card">
+            <h3>ভিডিও ১ (ফ্রি ট্রায়াল)</h3>
+            <p>এই ভিডিওটি সম্পূর্ণ ফ্রিতে দেখতে পারবেন।</p>
+            <button class="btn" onclick="watchVideo(1)">ভিডিও দেখুন</button>
+        </div>
+
+        <div class="video-card">
+            <h3>ভিডিও ২ (লক করা)</h3>
+            <p>এই ভিডিওটি দেখতে ৩টি বিজ্ঞাপন দেখতে হবে।</p>
+            <button class="btn lock" onclick="watchVideo(2)">লিংক আনলক করুন</button>
+        </div>
+    </div>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <h3>লগইন / সাইন-আপ প্রয়োজন</h3>
+            <p>ভিডিওটি দেখতে আপনার টেলিগ্রাম ফোন নাম্বার ভেরিফাই করুন।</p>
+            <button class="btn-verify" onclick="verifyUser()">টেলিগ্রাম দিয়ে ভেরিফাই করুন</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
